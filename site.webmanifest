@@ -1,0 +1,16 @@
+{
+  "name": "mikazera.com — Mikael Kenedy Mota",
+  "short_name": "mikazera",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#06110b",
+  "theme_color": "#06110b",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
