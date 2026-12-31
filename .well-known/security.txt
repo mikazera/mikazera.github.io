@@ -1,0 +1,4 @@
+Contact: mailto:mikaelkenedy515@gmail.com
+Expires: 2027-12-31T23:59:59-03:00
+Preferred-Languages: pt, en
+Canonical: https://mikazera.github.io/.well-known/security.txt
